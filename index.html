@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro FM Radio Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="radio">
+    <h1>🎵 Retro FM Radio</h1>
+    
+    <input type="text" id="searchBox" placeholder="Search for songs..." />
+    <button onclick="searchSongs()">Search</button>
+    <input type="file" accept="audio/*" onchange="playLocalSong(this.files[0])" />
+    <div id="results"></div>
+    <audio id="audioPlayer" controls></audio>
+    <p> songs with LOKESH</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

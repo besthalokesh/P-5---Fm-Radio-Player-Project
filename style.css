@@ -1,0 +1,45 @@
+body {
+  background: #111;
+  color: #eee;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.radio {
+  background: #222;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #0ff;
+  width: 300px;
+  text-align: center;
+}
+
+input[type="text"] {
+  width: 80%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  padding: 8px 12px;
+  background: #0ff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+audio {
+  margin-top: 15px;
+  width: 100%;
+}
+p{
+    color:#0ff;
+}
+p:hover{
+    color:#eee;
+}
